@@ -12,7 +12,7 @@ tags: ["Web", "Tabletop RPG", "Game Design", "JavaScript", "HTML", "CSS"]
 
 The **Forge Suite** is a set of small browser tools I built for the tabletop roleplaying games I play and run. Each one takes a blank-page problem for a game master or player, such as a backstory, a town, a fight or a spell, and turns it into a short series of choices and prompts. The goal is not to generate everything for you, but to give you structure and good questions so the result still feels like yours.
 
-The suite has been growing since August 2025. CharacterForge is the most complete, CityForge works end to end, and CombatForge and CastForge are still in progress.
+The suite has been growing since August 2025. All four tools now run end to end; CharacterForge is the most polished.
 
 ## CharacterForge
 
@@ -22,11 +22,11 @@ CharacterForge is a character and backstory generator with separate versions for
 
 CityForge builds settlements from a handful of choices: the type of place, how it began, what it is known for and how old it is. Each choice adds a prompt, such as what accident led to the founding or what great fear motivated its construction, and the answers become a settlement sheet that you can save and reload. It is inspired by the *Spectacular Settlements* from Nord Games LLC, which is credited on the tool.
 
-## CombatForge (in progress)
+## CombatForge
 
 CombatForge is an encounter builder that starts from the stakes, not the stat blocks. You choose a secondary objective (retrieve, protect, disable or escort), a failure consequence, up to three enemy roles (from brutes and leaders to artillery, lurkers and minions) and an environment. It then asks the questions a game master needs to answer to make the fight interesting, such as what each enemy's signature move is and what the terrain does when combat begins.
 
-## CastForge (in progress)
+## CastForge
 
 CastForge is a spell creator built around a **Spell Point Budget**. Each spell slot level has a base budget, from 15 points for a cantrip up to 230 for a 9th-level spell. Every choice you make adds or subtracts from it: area size, whether the spell needs an attack roll or a save, damage type, riders, duration and component costs. If your design costs more than the slot level you picked, the tool tells you the spell is too strong and which level it actually needs, so you can either raise the level or cut the power before you print the stat block.
 
@@ -40,6 +40,6 @@ CastForge is a spell creator built around a **Spell Point Budget**. Each spell s
 
 ## Final Result
 
-The Forge Suite is my testing ground for game design tools: small systems that need clear rules, sensible defaults and balance you can explain. CharacterForge is live, and I'm continuing to finish CombatForge and CastForge.
+The Forge Suite is my testing ground for game design tools: small systems that need clear rules, sensible defaults and balance you can explain. CharacterForge is live, and I'm continuing to refine the rest of the suite.
 
 You can try CharacterForge [here](https://characterforge.darthpackman.com/).
